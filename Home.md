@@ -6,6 +6,6 @@ Welcome to the Kayttisproju wiki!
 
 | eka | toka | kolmas |
 |:--:|:--:|:--:|
-||||||
-||||||
-||||||
+|[tästä toiselle sivulle](toinen sivu)|||||
+|[tästä toiselle sivulle](toinen sivu)|||||
+|[tästä toiselle sivulle](toinen sivu)|||||
