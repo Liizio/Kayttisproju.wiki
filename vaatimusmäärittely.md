@@ -27,7 +27,7 @@ Sisällysluettelo ?
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-![placeholder](https://www.lucidchart.com/publicSegments/view/189496f4-4bcc-424a-b653-6a09a4d7fefb/image.png)
+
 
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
   * Asiakastarina
@@ -95,7 +95,7 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![placeholder](https://www.lucidchart.com/publicSegments/view/189496f4-4bcc-424a-b653-6a09a4d7fefb/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
