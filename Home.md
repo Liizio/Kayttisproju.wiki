@@ -5,6 +5,8 @@ Welcome to the Kayttisproju wiki!
 * Joo, häkkäröin tällaisen sivun.
 * Moi t: anttuov :D
 * :8ball: 
+* :poop:
+
 | eka | toka | kolmas |
 |:--:|:--:|:--:|
 |[tästä toiselle sivulle](toinen sivu)|||||
