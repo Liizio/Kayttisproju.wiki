@@ -27,6 +27,8 @@ Sisällysluettelo ?
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
+![placeholder](https://www.lucidchart.com/publicSegments/view/189496f4-4bcc-424a-b653-6a09a4d7fefb/image.png)
+
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
   * Asiakastarina
 
