@@ -7,6 +7,7 @@ Welcome to the Kayttisproju wiki!
 * :8ball: 
 * :poop:
 * :joy: :ok_hand: 
+* :-1: :imp: :-1:
 
 | eka | toka | kolmas |
 |:--:|:--:|:--:|
