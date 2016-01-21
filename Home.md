@@ -6,9 +6,13 @@ Welcome to the Kayttisproju wiki!
 * Moi t: anttuov :D
 * :8ball: 
 * :poop:
+* :joy: :ok_hand: 
 
 | eka | toka | kolmas |
 |:--:|:--:|:--:|
 |[tästä toiselle sivulle](toinen sivu)|||||
 |[tästä toiselle sivulle](toinen sivu)|||||
 |[tästä toiselle sivulle](toinen sivu)|||||
+***
+
+***
