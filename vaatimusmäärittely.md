@@ -78,9 +78,8 @@ Tunnistetut asiakasprofiilit
 ## Asiakasprofiilit (Customer Profiles)
 
 * [Jarno Purnu, 28, tradenomi ](JarnoPurnu)
+* [Olga, 36, toimintaterapia opiskelija](Olga)
   
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
