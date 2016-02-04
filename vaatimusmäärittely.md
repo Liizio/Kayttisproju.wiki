@@ -27,8 +27,6 @@ Sisällysluettelo ?
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-
-
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
   * Asiakastarina
 
@@ -77,8 +75,16 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-* [Jarno Purnu, 28, tradenomi ](JarnoPurnu)
-* [Olga, 36, toimintaterapia opiskelija](Olga)
+* [Jarno Purnu](JarnoPurnu)
+* [Olga Tammimäki](Olga)
+* [Simo Selin](Selin)
+* [Matias Moilanen](Matias)
+* [Maija Laatikka](Maija)
+* [Kalervo Pulsu](Kalervo)
+* [Mauri "Sad Frog" L****n](SadFrog)
+* [Jamppa K. Ukka](Jamppa)
+* [Eliisa Avanto](Eliisa)
+
   
 
 
@@ -89,11 +95,6 @@ Tunnistetut asiakasprofiilit
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
 ![](https://www.lucidchart.com/publicSegments/view/a99b93de-46eb-446b-9f24-5ddcdeabc6e7/image.png)
-
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
