@@ -9,7 +9,7 @@ Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Liizio & anttuov
 
 
 
@@ -33,9 +33,7 @@ Sisällysluettelo ?
   * Asiakastarina
 
 ### Tilaaja
-
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+Narsuman
 
 ### Toimittaja
 
@@ -79,12 +77,10 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-Esimerkkejä! korvatkaa
+  * Jarno Purnu, 28, tradenomi 
+  * valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa. Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla. Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+* Arvo: Uskalikot, vaikuttajat
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
