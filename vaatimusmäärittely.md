@@ -75,15 +75,15 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-* [Jarno Purnu](JarnoPurnu)
-* [Olga Tammimäki](Olga)
-* [Simo Selin](Selin)
-* [Matias Moilanen](Matias)
-* [Maija Laatikka](Maija)
-* [Kalervo Pulsu](Kalervo)
-* [Mauri "Sad Frog" L****n](SadFrog)
-* [Jamppa K. Ukka](Jamppa)
-* [Eliisa Avanto](Eliisa)
+* [Profiili 1 - Jarno Purnu](JarnoPurnu)
+* [Profiili 2 - Olga Tammimäki](Olga)
+* [Profiili 3 - Simo Selin](Selin)
+* [Profiili 4 - Matias Moilanen](Matias)
+* [Profiili 5 - Maija Laatikka](Maija)
+* [Profiili 6 - Kalervo Pulsu](Kalervo)
+* [Profiili 7 - Mauri "Sad Frog" L****n](SadFrog)
+* [Profiili 8 - Jamppa K. Ukka](Jamppa)
+* [Profiili 9 - Eliisa Avanto](Eliisa)
 
   
 
@@ -124,7 +124,7 @@ ohjelmiston osa-alueita/lohkoja?
 * Blue Print-kuva ?
 
 
-### Asiakaspolku lisälaitteen hallinta [Matias] näkökulmasta
+### Asiakaspolku lisälaitteen hallinta [Profiili 4:n](Matias) näkökulmasta
 ![](https://www.lucidchart.com/publicSegments/view/0fbc870c-466d-47d1-82ab-be8f8e09d852/image.png)
 
 
