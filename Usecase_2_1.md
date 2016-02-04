@@ -29,8 +29,8 @@ Käyttäjä voi katsoa, kuinka paljon lisälaitteen varastossa on vielä ruokaa 
 	
 ### Lopputulos	
 
-Asiakas on onneissaan, kun tietää että käärmeellä on ruokaa.
+* Asiakas on onneissaan, kun tietää että käärmeellä on ruokaa.
 
 ### Käyttötiheys	
 
-Pari kertaa viikossa.
+* Pari kertaa viikossa.
