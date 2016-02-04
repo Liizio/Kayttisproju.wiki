@@ -121,7 +121,7 @@ ohjelmiston osa-alueita/lohkoja?
 ### Asiakaspolku käytöönotto [asiakasprofiili_1](Jarmo) näkökulmasta
 
 ![](https://www.lucidchart.com/publicSegments/view/e1dd9b81-e1c1-4553-8979-0a79340f659d/image.png)
-(Usecase_1_1)
+[Usecase1_1](Usecase_1_1)
 
 ### Asiakaspolku lisälaitteen hallinta [Profiili 4:n](Matias) näkökulmasta
 ![](https://www.lucidchart.com/publicSegments/view/0fbc870c-466d-47d1-82ab-be8f8e09d852/image.png)
