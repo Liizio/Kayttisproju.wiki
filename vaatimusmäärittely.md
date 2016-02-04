@@ -77,14 +77,8 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-  * Jarno Purnu, 28, tradenomi 
-  * valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa. Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla. Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-* Arvo: Uskalikot, vaikuttajat
-
-
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
-
-  * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+* [Jarno Purnu, 28, tradenomi ](JarnoPurnu)
+  
   * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
   * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
 
