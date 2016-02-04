@@ -124,15 +124,9 @@ ohjelmiston osa-alueita/lohkoja?
 * Blue Print-kuva ?
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku lisälaitteen hallinta [Matias] näkökulmasta
+![](https://www.lucidchart.com/publicSegments/view/0fbc870c-466d-47d1-82ab-be8f8e09d852/image.png)
 
-* lorem ipsum
-* Blue Print-kuva ?
-
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
