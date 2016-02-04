@@ -1,11 +1,4 @@
 
-
-
-Käyttötapauskuvaus-pohja
-
-# Lähde
-
-
 ## Käyttäjätunnuksen luominen
 
 Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
@@ -15,19 +8,15 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ![](https://www.lucidchart.com/publicSegments/view/aecef620-9bc6-4e9f-be0e-8f13d1fd8e01/image.png)
 
-Alkuperäinen lähde: wikipedia.org
+###Laatija: Liizio
 
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 4.2.2015 ver. 1.0
+  * Prosessi: Laitteen käyttöönottoprosessi
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1: Käyttäjä
+  * rooli 2: Järjestelmä
 
 ### Esitiedot/ehdot	
 
@@ -36,20 +25,18 @@ Alkuperäinen lähde: wikipedia.org
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 1. Käyttäjä painaa login -nappulaa Petcapsule -sivustolla.
+  * 2. Käyttäjä valitsee käyttäjätunnuksen, salasanan ja muut profiilia varten tarvittavat tiedot.
+  * 3. Järjestelmä tarkastaa, että edellä annetut tiedot ovat oikein, ja että salasana on sopiva.
+  * 4. Käyttäjältä kysytään vahvistusta annetuista tiedoista.
+  * 5. Järjestelmä tallentaa tarvittavat tiedot tietokantaan.
+  * 6. Järjestelmä lähettää aktivointiviestin käyttäjän sähköpostiin.
+  * 7. käyttäjä aktivoi tunnukset saamansa linkin kautta.
+
 
 ### Poikkeukset
  
-   * P1	
-
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
+   * P1 Järjestelmä huomauttaa käyttäjän tietojen virheellisyydestä.
 
 Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
 
