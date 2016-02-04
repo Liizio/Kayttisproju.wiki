@@ -118,10 +118,9 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+### Asiakaspolku käytöönotto [asiakasprofiili_1](Jarmo) näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+![](https://www.lucidchart.com/publicSegments/view/e1dd9b81-e1c1-4553-8979-0a79340f659d/image.png)
 
 
 ### Asiakaspolku lisälaitteen hallinta [Profiili 4:n](Matias) näkökulmasta
