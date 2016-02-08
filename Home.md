@@ -5,7 +5,7 @@ Welcome to the Kayttisproju wiki!
 * Joo, häkkäröin tällaisen sivun.
 * Moi t: anttuov :D
 * :8ball: 
-* :poop:
+* :poop: :tangerine: :japan: :zap: :1234: :mahjong: :mahjong: :mahjong: :mahjong: :mahjong: :mahjong: 
 * :joy: :ok_hand: 
 * :-1: :imp: :-1:
 
