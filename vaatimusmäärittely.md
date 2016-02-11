@@ -137,6 +137,8 @@ ohjelmiston osa-alueita/lohkoja?
 * [Ruuan jakaminen](Usecase_2_2)
 * [Automaattisen ruuanjaon asettaminen](Usecase_2_3)
 
+![](https://www.lucidchart.com/publicSegments/view/c53db8b4-091b-4c22-b9ac-23dfda31c784/image.png)
+
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
