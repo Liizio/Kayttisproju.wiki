@@ -1,7 +1,7 @@
 
 #PetCapsule -palvelun vaatimusmäärittely
 
-Dokumentin versionumero 0.1
+Dokumentin versionumero 0.1.337 alpha, like its makers.
 
 ### Materiaalin luokittelu
 
@@ -11,24 +11,13 @@ Julkinen
 
 Liizio & anttuov
 
-
-
-## Sisältö
-
-Sisällysluettelo ?
-
-
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+  * Vaatimusmäärittely petCapsule -palvelun toiminnasta. 
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * PetCapsule on palvelu, jonka ideana on myydä lemmikinomistajalle PetCapsule -laite, jolla voi kommunikoida lemmikin kanssa. PetCasuleita tarjotaan useita erilaisia erilaisille lemmikeille, ja siihen voi myös hankkia erilaisia lisälaitteita.
 
 ### Tilaaja
 Narsuman
