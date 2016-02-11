@@ -36,11 +36,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ### Poikkeukset
  
-   * P1 Järjestelmä huomauttaa käyttäjän tietojen virheellisyydestä.
+   * P1 valittu käyttäjätunnus/salasana on jo käytössä, käyttäjää kehotetaan vaihtamaan tunnus/salasana.
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
+  * P2 Järjestelmä huomauttaa käyttäjän tietojen virheellisyydestä. Järjestelmä kehottaa käyttäjää korjaamaan virheet.	
 	
 ### Lopputulos	
 
