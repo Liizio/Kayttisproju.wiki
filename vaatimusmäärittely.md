@@ -118,7 +118,7 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1](JarnoPurnu) näkökulmasta
+### Asiakaspolku käytöönotto [Profiili 1:n](JarnoPurnu) näkökulmasta
 
 ![](https://www.lucidchart.com/publicSegments/view/e1dd9b81-e1c1-4553-8979-0a79340f659d/image.png)
 [Usecase1_1](Usecase_1_1)
