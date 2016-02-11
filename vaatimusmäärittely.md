@@ -75,11 +75,11 @@ Tunnistetut asiakasprofiilit
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![placeholder](https://www.lucidchart.com/publicSegments/view/189496f4-4bcc-424a-b653-6a09a4d7fefb/image.png)
+![placeholder](https://www.lucidchart.com/publicSegments/view/084f6f64-91c4-4039-89f8-678242fb0576/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
-![](https://www.lucidchart.com/publicSegments/view/a99b93de-46eb-446b-9f24-5ddcdeabc6e7/image.png)
+![](https://www.lucidchart.com/publicSegments/view/bb6595c3-5912-402c-a1fe-8865401b6d39/image.png)
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
@@ -105,8 +105,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku käytöönotto [Profiili 1:n](JarnoPurnu) näkökulmasta
 
-![](https://www.lucidchart.com/publicSegments/view/e1dd9b81-e1c1-4553-8979-0a79340f659d/image.png)
-### Use case ruokalisälaitteen hallinnasta
+![](https://www.lucidchart.com/publicSegments/view/bb6595c3-5912-402c-a1fe-8865401b6d39/image.png)
+### Use case Tilin luomisesta ja hallinnasta
 
 ![](https://www.lucidchart.com/publicSegments/view/aecef620-9bc6-4e9f-be0e-8f13d1fd8e01/image.png)
 * [Tilin luominen ja aktivoiminen](Usecase_1_1)
