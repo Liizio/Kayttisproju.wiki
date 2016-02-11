@@ -33,4 +33,4 @@ Käyttäjä voi katsoa, kuinka paljon lisälaitteen varastossa on vielä ruokaa 
 
 ### Käyttötiheys	
 
-* Päivittäin
+* Pari kertaa päivässä.
