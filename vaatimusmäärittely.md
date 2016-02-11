@@ -132,35 +132,37 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Videopuhelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Videoyhteys Petcapsuleen etänä Internetin kautta
+  ## Vaatimukset
+  * Viive alle sekunti
+  * Pitää toimia tietokoneilla ja mobiililaitteilla
+  * 60 FPS
 
-### Ominaisuus 2
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+### Etäruokinta
 
-### Ominaisuus 3
+  * Ruokalisälaitteen avulla voi ruokkia lemmikkiä
+  ## Vaatimukset
+  * Ruuan määrän tarkistus
+  * Automaattinen asetus
+  * Ruokavarasto suojattu lemmikiltä
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+### Yksinkertainen käyttö
 
-### Ominaisuus 4
+  * Helppo ja nopea ottaa käyttöön, kaikki osaa ;^).
+  ## Vaatimukset
+  * Käyttöliittymä ja ohjeet yleisimmillä kielillä
+  * QR-koodi rekisteröinti mahdollista
+  * Käyttöliittymä suurikokoinen ja skaalautuva
+  * Monimutkaisemmat ominaisuudet piilossa peruskäyttäjältä
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+### Kustomointi
+
+  * Erikokoiset Petcapsulet ja monipuoliset lisälaitteet.
+  ## Vaatimukset
+  * 4 Paikkaa eri lisälaitteille
 
 ## Käyttötapaukset
 
