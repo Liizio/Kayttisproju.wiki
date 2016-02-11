@@ -24,20 +24,16 @@ Narsuman
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  Tm. LIIZIO&ANTTUOV&co. RY OY LTD. 
 
 ### Aikataulu
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
-
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Profiiliasiakastapaamiset | 10.1.2016 | 16.1.2016 |  | P3 |
+| Sidosryhmä tapaaminen | 12.2.2016 | |  | P4 |
+| Esi-katselmointi | 25.3.2016 | |  | P1 |
+| Vaatimusmäärittely luovutetaan | 28.4.2016 | 12.4.2016 |  | P1 |
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
