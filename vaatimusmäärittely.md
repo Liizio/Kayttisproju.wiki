@@ -131,7 +131,9 @@ ohjelmiston osa-alueita/lohkoja?
 ### Videopuhelu
 
   * Videoyhteys Petcapsuleen etänä Internetin kautta
+
 ## Vaatimukset
+
   * Viive alle sekunti
   * Pitää toimia tietokoneilla ja mobiililaitteilla
   * 60 FPS
@@ -140,7 +142,9 @@ ohjelmiston osa-alueita/lohkoja?
 ### Etäruokinta
 
   * Ruokalisälaitteen avulla voi ruokkia lemmikkiä
+
 ## Vaatimukset
+
   * Ruuan määrän tarkistus
   * Automaattinen asetus
   * Ruokavarasto suojattu lemmikiltä
@@ -148,7 +152,9 @@ ohjelmiston osa-alueita/lohkoja?
 ### Yksinkertainen käyttö
 
   * Helppo ja nopea ottaa käyttöön, kaikki osaa ;^).
+
 ## Vaatimukset
+
   * Käyttöliittymä ja ohjeet yleisimmillä kielillä
   * QR-koodi rekisteröinti mahdollista
   * Käyttöliittymä suurikokoinen ja skaalautuva
