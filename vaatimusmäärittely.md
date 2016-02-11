@@ -132,7 +132,7 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Videoyhteys Petcapsuleen etänä Internetin kautta
 
-## Vaatimukset
+#### Vaatimukset
 
   * Viive alle sekunti
   * Pitää toimia tietokoneilla ja mobiililaitteilla
