@@ -38,18 +38,13 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
  
    * P1 valittu käyttäjätunnus/salasana on jo käytössä, käyttäjää kehotetaan vaihtamaan tunnus/salasana.
 
-   * P1 Järjestelmä huomauttaa käyttäjän tietojen virheellisyydestä. Järjestelmä kehottaa käyttäjää korjaamaan virheet.	
+   * P2 Järjestelmä huomauttaa käyttäjän tietojen virheellisyydestä. Järjestelmä kehottaa käyttäjää korjaamaan virheet.
+   * P3 Käyttäjä ei onnistu aktivoimaan tunnuksia. Tunnus poistuu järjestelmästä määräajan kuluttua.
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Asiakkaan tiedot on lisätty järjestelmään, ja ne on aktivoitu. Käyttäjä voi nyt hallita tiliään.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+Uusien käyttäjien määrää on hankala arvioida, mutta parhaassa tapauksessa on lienee syytä varautua jopa satoihin uusiin tileihin /pvä.
