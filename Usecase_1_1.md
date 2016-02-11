@@ -19,12 +19,11 @@ Asiakas luo käyttäjätilin itselleen ja aktivoi sen.
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Käyttäjällä tulee olla sähköpostiosoite aktivoimista varten.
 
 ### Käyttötapauksen kuvaus
 
-  * 1. Käyttäjä painaa login -nappulaa Petcapsule -sivustolla.
+  * 1. Käyttäjä painaa Register -nappulaa Petcapsule -sivustolla.
   * 2. Käyttäjä valitsee käyttäjätunnuksen, salasanan ja muut profiilia varten tarvittavat tiedot.
   * 3. Järjestelmä tarkastaa, että edellä annetut tiedot ovat oikein, ja että salasana on sopiva.
   * 4. Käyttäjältä kysytään vahvistusta annetuista tiedoista.
