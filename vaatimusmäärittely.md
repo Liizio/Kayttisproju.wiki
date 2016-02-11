@@ -132,9 +132,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Use case ruokalisälaitteen hallinnasta
 ![](https://www.lucidchart.com/publicSegments/view/03029284-b002-48aa-82fb-c94549b65a7c/image.png)
-[Ruuan määrän tarkastus](Usecase_2_1)
-[Ruuan jakaminen](Usecase_2_2)
-[Automaattisen ruuanjaon asettaminen](Usecase_2_3)
+* [Ruuan määrän tarkastus](Usecase_2_1)
+* [Ruuan jakaminen](Usecase_2_2)
+* [Automaattisen ruuanjaon asettaminen](Usecase_2_3)
 
 
 
