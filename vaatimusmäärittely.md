@@ -111,7 +111,7 @@ ohjelmiston osa-alueita/lohkoja?
 ![](https://www.lucidchart.com/publicSegments/view/aecef620-9bc6-4e9f-be0e-8f13d1fd8e01/image.png)
 * [Tilin luominen ja aktivoiminen](Usecase_1_1)
 * [Salasanan vaihto](Usecase_1_2)
-* [Kirajutuminen](Usecase_1_3)
+* [Kirjautuminen](Usecase_1_3)
 
 ### Asiakaspolku lisälaitteen hallinta [Profiili 4:n](Matias) näkökulmasta
 ![](https://www.lucidchart.com/publicSegments/view/0fbc870c-466d-47d1-82ab-be8f8e09d852/image.png)
