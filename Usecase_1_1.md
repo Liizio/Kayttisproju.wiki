@@ -38,7 +38,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
  
    * P1 valittu käyttäjätunnus/salasana on jo käytössä, käyttäjää kehotetaan vaihtamaan tunnus/salasana.
 
-  * P2 Järjestelmä huomauttaa käyttäjän tietojen virheellisyydestä. Järjestelmä kehottaa käyttäjää korjaamaan virheet.	
+   * P1 Järjestelmä huomauttaa käyttäjän tietojen virheellisyydestä. Järjestelmä kehottaa käyttäjää korjaamaan virheet.	
 	
 ### Lopputulos	
 
