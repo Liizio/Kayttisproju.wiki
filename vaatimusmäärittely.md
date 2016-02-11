@@ -130,6 +130,12 @@ ohjelmiston osa-alueita/lohkoja?
 ### Asiakaspolku lisälaitteen hallinta [Profiili 4:n](Matias) näkökulmasta
 ![](https://www.lucidchart.com/publicSegments/view/0fbc870c-466d-47d1-82ab-be8f8e09d852/image.png)
 
+### Use case ruokalisälaitteen hallinnasta
+![](https://www.lucidchart.com/publicSegments/view/03029284-b002-48aa-82fb-c94549b65a7c/image.png)
+[Ruuan määrän tarkastus](Usecase_2_1)
+[Ruuan jakaminen](Usecase_2_2)
+[Automaattisen ruuanjaon asettaminen](Usecase_2_3)
+
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
