@@ -143,7 +143,7 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Ruokalisälaitteen avulla voi ruokkia lemmikkiä
 
-## Vaatimukset
+#### Vaatimukset
 
   * Ruuan määrän tarkistus
   * Automaattinen asetus
@@ -153,7 +153,7 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Helppo ja nopea ottaa käyttöön, kaikki osaa ;^).
 
-## Vaatimukset
+#### Vaatimukset
 
   * Käyttöliittymä ja ohjeet yleisimmillä kielillä
   * QR-koodi rekisteröinti mahdollista
@@ -163,8 +163,9 @@ ohjelmiston osa-alueita/lohkoja?
 ### Kustomointi
 
   * Erikokoiset Petcapsulet ja monipuoliset lisälaitteet.
-## Vaatimukset
+#### Vaatimukset
   * 4 Paikkaa eri lisälaitteille
+  
 
 ## Käyttötapaukset
 
