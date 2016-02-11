@@ -7,6 +7,11 @@ Asiakas kirjautuu sisään käyttäjätililleen
 
 ![](https://www.lucidchart.com/publicSegments/view/aecef620-9bc6-4e9f-be0e-8f13d1fd8e01/image.png)
 
+## Sekvenssikaavio
+
+
+![](https://www.lucidchart.com/publicSegments/view/bad3f752-9910-4145-b45d-ef9215ebaf55/image.png)
+
 ###Laatija: Liizio
 
   * 4.2.2015 ver. 1.0
