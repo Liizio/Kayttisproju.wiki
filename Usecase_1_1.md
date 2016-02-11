@@ -1,8 +1,7 @@
 
 ## Käyttäjätunnuksen luominen
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Asiakas luo käyttäjätilin itselleen ja aktivoi sen.
 
 ## Kuva
 
