@@ -1,5 +1,7 @@
 ### Yksinkertainen käyttö
 
+Vastuuhenkilö: Liizio
+
   * Helppo ja nopea ottaa käyttöön, kaikki osaa ;^).
 
 * Vaatimukset
