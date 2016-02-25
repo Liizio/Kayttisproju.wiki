@@ -6,3 +6,4 @@ Vastuuhenkilö: Liizio
 
 * Vaatimukset
   * Helposti asennettavia ja yhteensopivia.
+  * Lisälaitteet: 
