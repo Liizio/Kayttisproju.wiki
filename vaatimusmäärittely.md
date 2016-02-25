@@ -128,9 +128,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-* [Ominaisuus 1: videopuhelu](ominaisuus 1)
+* [Ominaisuus 1: Videopuhelu](ominaisuus 1)
 
-* [Ominaisuus 2: etäruokinta](ominaisuus 2)
+* [Ominaisuus 2: Etäruokinta](ominaisuus 2)
 
 * [Ominaisuus 3: Yksinkertainen käyttö](ominaisuus 3)
 
@@ -138,7 +138,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 * [Ominaisuus 5: Kustomointi](ominaisuus 5)
 
-* [Ominaisuus 6: Akstiivisuusseuranta](ominaisuus 6)
+* [Ominaisuus 6: Aktiivisuusseuranta](ominaisuus 6)
 
 
 ## Käyttötapaukset
