@@ -1,4 +1,5 @@
 ### Aktiivisuusseuranta
+Vastuuhenkilö: anttuov
 
   * Petcapsulen avulla käyttäjä voi seurata elikkonsa liikkeitä päivänaikana
 
