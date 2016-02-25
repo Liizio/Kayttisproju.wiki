@@ -1,4 +1,5 @@
 ### Etäruokinta
+Vastuuhenkilö: anttuov
 
   * Ruokalisälaitteen avulla voi ruokkia lemmikkiä
 
