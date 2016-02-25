@@ -128,42 +128,18 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### Videopuhelu
+* [Ominaisuus 1: videopuhelu](ominaisuus 1)
 
-  * Videoyhteys Petcapsuleen etänä Internetin kautta
+* [Ominaisuus 2: etäruokinta](ominaisuus 2)
 
-* Vaatimukset
-  * Viive alle sekunti
-  * Pitää toimia tietokoneilla ja mobiililaitteilla
-  * 60 FPS
+* [Ominaisuus 3: Yksinkertainen käyttö](ominaisuus 3)
 
+* [Ominaisuus 4: Lisälaitteet](ominaisuus 4)
 
-### Etäruokinta
+* [Ominaisuus 5: Kustomointi](ominaisuus 5)
 
-  * Ruokalisälaitteen avulla voi ruokkia lemmikkiä
+* [Ominaisuus 6: Akstiivisuusseuranta](ominaisuus 6)
 
-* Vaatimukset
-  * Ruuan määrän tarkistus
-  * Automaattinen asetus
-  * Ruokavarasto suojattu lemmikiltä
-
-### Yksinkertainen käyttö
-
-  * Helppo ja nopea ottaa käyttöön, kaikki osaa ;^).
-
-* Vaatimukset
-  * Käyttöliittymä ja ohjeet yleisimmillä kielillä
-  * QR-koodi rekisteröinti mahdollista
-  * Käyttöliittymä suurikokoinen ja skaalautuva
-  * Monimutkaisemmat ominaisuudet piilossa peruskäyttäjältä
-
-### Kustomointi
-
-  * Erikokoiset Petcapsulet ja monipuoliset lisälaitteet.
-
-* Vaatimukset
-  * 4 Paikkaa eri lisälaitteille
-  
 
 ## Käyttötapaukset
 
