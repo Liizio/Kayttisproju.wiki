@@ -1,5 +1,7 @@
 ### Videopuhelu
 
+Vastuuhenkilö: anttuov
+
   * Videoyhteys Petcapsuleen etänä Internetin kautta
 
 * Vaatimukset
