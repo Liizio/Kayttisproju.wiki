@@ -1,5 +1,7 @@
 ### Lisälaitteet
 
+Vastuuhenkilö: Liizio
+
   * Petcapsuleen tulee olla tarjolla monipuolisia lisälaitteita.
 
 * Vaatimukset
