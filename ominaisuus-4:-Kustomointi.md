@@ -4,3 +4,5 @@
 
 * Vaatimukset
   * 4 Paikkaa eri lisälaitteille
+  * Erikokoisia Petcapsuleja eri kokoisille eläimille.
+  * Eri värisiä Petcapsuleja
