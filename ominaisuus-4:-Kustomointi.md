@@ -1,5 +1,7 @@
 ### Kustomointi
 
+Vastuuhenkilö: Liizio
+
   * Erikokoiset Petcapsulet ja monipuoliset lisälaitteet.
 
 * Vaatimukset
