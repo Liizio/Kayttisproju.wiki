@@ -1,0 +1,6 @@
+### Kustomointi
+
+  * Erikokoiset Petcapsulet ja monipuoliset lisälaitteet.
+
+* Vaatimukset
+  * 4 Paikkaa eri lisälaitteille
