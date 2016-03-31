@@ -49,21 +49,12 @@ Narsuman
 ### Asiakaspolku käyttöönotto [Profiili 1:n](JarnoPurnu) näkökulmasta
 
 ![](https://www.lucidchart.com/publicSegments/view/bb6595c3-5912-402c-a1fe-8865401b6d39/image.png)
-### Use case Tilin luomisesta ja hallinnasta
 
-![](https://www.lucidchart.com/publicSegments/view/aecef620-9bc6-4e9f-be0e-8f13d1fd8e01/image.png)
-* [Tilin luominen ja aktivoiminen](Usecase_1_1)
-* [Salasanan vaihto](Usecase_1_2)
-* [Kirjautuminen](Usecase_1_3)
 
 ### Asiakaspolku lisälaitteen hallinta [Profiili 4:n](Matias) näkökulmasta
 ![](https://www.lucidchart.com/publicSegments/view/0fbc870c-466d-47d1-82ab-be8f8e09d852/image.png)
 
-### Use case ruokalisälaitteen hallinnasta
-![](https://www.lucidchart.com/publicSegments/view/03029284-b002-48aa-82fb-c94549b65a7c/image.png)
-* [Ruuan määrän tarkastus](Usecase_2_1)
-* [Ruuan jakaminen](Usecase_2_2)
-* [Automaattisen ruuanjaon asettaminen](Usecase_2_3)
+
 
 ![](https://www.lucidchart.com/publicSegments/view/c53db8b4-091b-4c22-b9ac-23dfda31c784/image.png)
 
@@ -84,26 +75,18 @@ Narsuman
 
 ## Käyttötapaukset
 
-### Tärkeimmät käyttötapaukset kuvana
+### Use case Tilin luomisesta ja hallinnasta
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
+![](https://www.lucidchart.com/publicSegments/view/aecef620-9bc6-4e9f-be0e-8f13d1fd8e01/image.png)
+* [Tilin luominen ja aktivoiminen](Usecase_1_1)
+* [Salasanan vaihto](Usecase_1_2)
+* [Kirjautuminen](Usecase_1_3)
 
-### Käyttötapaus 1
-
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 2
-
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 3
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
+### Use case ruokalisälaitteen hallinnasta
+![](https://www.lucidchart.com/publicSegments/view/03029284-b002-48aa-82fb-c94549b65a7c/image.png)
+* [Ruuan määrän tarkastus](Usecase_2_1)
+* [Ruuan jakaminen](Usecase_2_2)
+* [Automaattisen ruuanjaon asettaminen](Usecase_2_3)
 ## [Riskit](Riskit)  (Risks)
 
 ## Yleiset vaatimukset (Functional Requirements)
