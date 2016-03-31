@@ -12,8 +12,10 @@ Erillisesti ostettava Petcapsule ruokalisälaitteen avulla voi ruokkia lemmikki�
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Use Case 2_1](Usecase_2_1)
+* [Use Case 2_2](Usecase_2_2)
+* [Use Case 2_3](Usecase_2_3)
+
 
 
 ### Alustavat käyttäjätarinat (User Storys)
