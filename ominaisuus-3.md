@@ -36,8 +36,7 @@ Vastuuhenkilö: Liizio
 
   * Sovelluksen käyttö vaatii toimivan Internet -yhteyden.
 
-### Testauksessa huomioitavaa:
+### Testi
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-
+[Salasanan vaihdon testi](testi_1)
 
