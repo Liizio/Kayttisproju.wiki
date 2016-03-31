@@ -1,6 +1,6 @@
 ### Lisälaitteet
 
-Vastuuhenkilö: Liizio
+Vastuuhenkilö: Anttuov
 
   * Petcapsuleen tulee olla tarjolla monipuolisia lisälaitteita.
 
