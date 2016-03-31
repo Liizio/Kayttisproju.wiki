@@ -46,11 +46,7 @@ Narsuman
 
 ![](https://www.lucidchart.com/publicSegments/view/bb6595c3-5912-402c-a1fe-8865401b6d39/image.png)
 
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
-
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
-
-### Asiakaspolku käytöönotto [Profiili 1:n](JarnoPurnu) näkökulmasta
+### Asiakaspolku käyttöönotto [Profiili 1:n](JarnoPurnu) näkökulmasta
 
 ![](https://www.lucidchart.com/publicSegments/view/bb6595c3-5912-402c-a1fe-8865401b6d39/image.png)
 ### Use case Tilin luomisesta ja hallinnasta
@@ -70,8 +66,6 @@ Narsuman
 * [Automaattisen ruuanjaon asettaminen](Usecase_2_3)
 
 ![](https://www.lucidchart.com/publicSegments/view/c53db8b4-091b-4c22-b9ac-23dfda31c784/image.png)
-
-
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
