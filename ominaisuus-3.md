@@ -4,13 +4,18 @@ Vastuuhenkilö: Liizio
 
 ### Kuvaus
 
-  * Petcapsule on helppo ja nopea ottaa käyttöön. Käyttöliittymän tulee olla selkeä ja yksinkertainen, sopiva sekä lapsille että vanhukseille.
+  * Petcapsule on helppo ja nopea ottaa käyttöön. Käyttöliittymän tulee olla selkeä ja yksinkertainen, sopiva sekä lapsille että vanhuksille.
 
 ### Käyttötapaukset (Use Cases)
 
 * [Käyttäjätunnuksen luominen](Usecase_1_1)
 * [Salasanan vaihto](Usecase_1_2)
 * [Kirjautuminen tiliin](Usecase_1_3)
+
+### Alustavat käyttäjätarinat (User Storys)
+
+* Käyttäjänä haluan mahdollisuuden rekisteröidä PetCapsulen QR-koodin avulla, koska koodin naputteleminen erikseen on kovin vaivalloista.
+* Käyttäjänä haluan mahdollisuuden vaihtaa käyttöliittymän kieltä, koska osa perheestäni ei puhu suomea.
 
 ### Käyttöliittymänäkymä/mock
 
