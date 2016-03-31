@@ -45,4 +45,5 @@ Petcapsule-sovelluksessa ruokalisälaitteen hallinnassa
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS: Lisälaite jakoi ruuat 1 minuutin sisään asetetusta ajankohdasta
+
 FAIL: Lisälaite ei jakanut ruokia, tai jakoi ne yli minuutin ajankohdasta ohi
