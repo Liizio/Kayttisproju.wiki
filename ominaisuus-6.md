@@ -11,6 +11,10 @@ Vastuuhenkilö: Liizio
 
 * -
 
+### Alustavat käyttäjätarinat (User Storys)
+
+* Käyttäjänä haluan, että näen lemmikkini sovelluksen kautta aina kun haluan, koska silloin tunnen tietäväni elikkoni tilan.
+
 ### Käyttöliittymänäkymä/mock
 
 * [Käyttöliittymä Mock-Up](https://www.fluidui.com/editor/live/preview/p_8eafmBbtMw7yB9nJCoP5S8MAyZFqddeM.1459426375188)
