@@ -3,8 +3,12 @@
 ## Automaattisen ruuanjaon asettaminen.
 
 Käyttäjä voi asettaa lisälaitteen antamaan ruokaa tietyn määrän tiettyyn aikaan automaattisesti.
-## Kuva
+## Use-case kuva
 ![](https://www.lucidchart.com/publicSegments/view/03029284-b002-48aa-82fb-c94549b65a7c/image.png)
+
+## Sekvenssikaavio
+![](https://www.lucidchart.com/publicSegments/view/c53db8b4-091b-4c22-b9ac-23dfda31c784/image.png)
+
 ###Laatija Antti Tuovinen
 
   * 11.2.2016
