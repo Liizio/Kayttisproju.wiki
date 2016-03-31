@@ -42,10 +42,6 @@ Narsuman
 
 ![placeholder](https://www.lucidchart.com/publicSegments/view/084f6f64-91c4-4039-89f8-678242fb0576/image.png)
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
-
-![](https://www.lucidchart.com/publicSegments/view/bb6595c3-5912-402c-a1fe-8865401b6d39/image.png)
-
 ### Asiakaspolku käyttöönotto [Profiili 1:n](JarnoPurnu) näkökulmasta
 
 ![](https://www.lucidchart.com/publicSegments/view/bb6595c3-5912-402c-a1fe-8865401b6d39/image.png)
@@ -53,10 +49,6 @@ Narsuman
 
 ### Asiakaspolku lisälaitteen hallinta [Profiili 4:n](Matias) näkökulmasta
 ![](https://www.lucidchart.com/publicSegments/view/0fbc870c-466d-47d1-82ab-be8f8e09d852/image.png)
-
-
-
-![](https://www.lucidchart.com/publicSegments/view/c53db8b4-091b-4c22-b9ac-23dfda31c784/image.png)
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
