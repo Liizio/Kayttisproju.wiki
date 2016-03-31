@@ -2,14 +2,11 @@
 
   * Testitapauksen suunnittelija: Liizio
   * Testitapauksen hyväksyjä: Anttuov
-  * Luontipvm : 31.03.2015
+  * Luontipvm : 31.03.2016
 
 ### Päivityshistoria
 
-* versio 1.2 - 30.03.2016 - Tarhytti - testiaskeleet-kappale muutettu taulukkomuotoon & esimerkkejä lisätty
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 1.0 - 31.03.2016 - Liizio - testitapaus luotu
 
 ### Testin kuvaus
 
@@ -26,9 +23,7 @@ Tarkistetaan, että järjestelmä hyväsksyy vain ja ainostaan oikeanlaisen sala
 
 ### Alkutilanne (Pre-state): 
 
-esim 1: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
-
-esim 2: Palvelu saavutettavissa, puhelinumero asetettu kosteushälytykseen
+esim 1: Palvelu saavutettavissa, Käyttäjätili aktivoitu ja käyttäjä on kirjautunut sisään.
 
 ### Testiaskeleet (Test Steps)
 
@@ -37,32 +32,20 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
-| 2. Mittaa kirjaantumiseen kuluva aika | |
-| 3. Kirjaudu ulos palvelusta | Palvelusta uloskirjautuminen onnistuu |
-
-esim 2:
-
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta kosteuden hälytysraja 50%:iin | Hälytysraja muuttuu näytöllä |
-| 2. Nosta kosteus yli 50%:in | Järjestelmä lähettää hälytyksen käyttäjälle |
-| 3. Laske kosteus alle 50%:in | Järjesteläm lähettää hälytyksen peruutuksen |
+| 1. Vaihda salasana käyttäjätilin asetuksissa | Järjestelmä tarkistaa salasanan sopivuuden |
+| 2. Uusi salasana otetaan käyttöön | |
+| 3. Kirjaudu sisään käyttäen uutta salasanaa | kirjautuminen onnistuu |
 
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* Järjestelmä tallentaa uuden salasanan välittömästi.
 
 ### Testin lopputilanne (End-State)
 
 esim 1:
- - Jokainen kirjaantuminen onnistui
+ - salasanan vaihto onnistui
 
-esim 2:
- - Järjestelmässä ei ole päällä kosteushälytystä
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
@@ -71,9 +54,3 @@ esim 1:
 PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
 
 FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
-
-esim 2:
-
-PASS: hälytysrajan pystyi asettamaan ja hälytys lähetettiin määriteltyyn numeroon rajan ylittyessä
-
-FAIL: hälytystä ei lähetetty
