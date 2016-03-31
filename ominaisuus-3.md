@@ -9,6 +9,8 @@ Vastuuhenkilö: Liizio
 ### Käyttötapaukset (Use Cases)
 
 * [Käyttäjätunnuksen luominen](Usecase_1_1)
+* [Salasanan vaihto](Usecase_1_2)
+* [Kirjautuminen tiliin](Usecase_1_3)
 
 ### Käyttöliittymänäkymä/mock
 
