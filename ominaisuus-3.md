@@ -30,11 +30,11 @@ Vastuuhenkilö: Liizio
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Käyttöliittymän tulee toimia jouhevasti vanhoillakin laitteilla
+  * Käyttöliittymän tulee toimia jouhevasti vanhoillakin laitteilla
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* -
+  * Sovelluksen käyttö vaatii toimivan Internet -yhteyden.
 
 ### Testauksessa huomioitavaa:
 
