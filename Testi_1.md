@@ -19,7 +19,7 @@ Tarkistetaan, että järjestelmä hyväsksyy vain ja ainostaan oikeanlaisen sala
 ### Linkit
  
   * Käyttötapaus: [Usecase_1_2]()
-  * Ominaisuus: [XXXXX]()
+  * Ominaisuus: [ominaisuus 3]()
 
 ### Alkutilanne (Pre-state): 
 
