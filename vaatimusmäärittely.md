@@ -69,13 +69,11 @@ Narsuman
 
 ### Use case Tilin luomisesta ja hallinnasta
 
-![](https://www.lucidchart.com/publicSegments/view/aecef620-9bc6-4e9f-be0e-8f13d1fd8e01/image.png)
 * [Tilin luominen ja aktivoiminen](Usecase_1_1)
 * [Salasanan vaihto](Usecase_1_2)
 * [Kirjautuminen](Usecase_1_3)
 
 ### Use case ruokalisälaitteen hallinnasta
-![](https://www.lucidchart.com/publicSegments/view/03029284-b002-48aa-82fb-c94549b65a7c/image.png)
 * [Ruuan määrän tarkastus](Usecase_2_1)
 * [Ruuan jakaminen](Usecase_2_2)
 * [Automaattisen ruuanjaon asettaminen](Usecase_2_3)
