@@ -25,11 +25,10 @@ Käyttäjä voi asettaa lisälaitteen antamaan ruokaa tietyn määrän tiettyyn 
 ### Käyttötapauksen kuvaus
 
  * 1 Käyttäjä valitsee Petcapsule sovelluksessa jonkin omistamansa Petcapsulen.
- * 2 Käyttäjä painaa lisälaitteet nappia.
+ * 2 Käyttäjä painaa Extra devices -nappia.
  * 3 Valitse ruokalisälaite
  * 4 Valitse automaattinen jako
- * 5 Syötä kellonaika
- * 6 Syötä päivämäärä
+ * 5 Syötä päivämäärä ja kellonaika
  * 7 Syötä ruuan määrä
  * 8 Varmista painamalla OK
 
