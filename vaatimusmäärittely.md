@@ -26,38 +26,6 @@ Narsuman
 
   Tm. LIIZIO&ANTTUOV&co. RY OY LTD. 
 
-### Aikataulu
-
-| Etappi | Alkaa | Loppuu | | | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 10.1.2016 | 16.1.2016 |  | P3 |
-| Sidosryhmä tapaaminen | 12.2.2016 | |  | P4 |
-| Esi-katselmointi | 25.3.2016 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.4.2016 | 12.4.2016 |  | P1 |
-
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
-
-
-### Sidosryhmät (Stakeholders)
-
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
-
-Sidosryhmät (esimerkkejä)
-
-* [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
-
-Tunnistetut asiakasprofiilit 
-
 ## Asiakasprofiilit (Customer Profiles)
 
 * [Profiili 1 - Jarno Purnu](JarnoPurnu)
@@ -70,9 +38,6 @@ Tunnistetut asiakasprofiilit
 * [Profiili 8 - Jamppa K. Ukka](Jamppa)
 * [Profiili 9 - Eliisa Avanto](Eliisa)
 
-  
-
-
 ## Sidosryhmäkartta (Stakeholder map)
 
 ![placeholder](https://www.lucidchart.com/publicSegments/view/084f6f64-91c4-4039-89f8-678242fb0576/image.png)
@@ -80,24 +45,6 @@ Tunnistetut asiakasprofiilit
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
 ![](https://www.lucidchart.com/publicSegments/view/bb6595c3-5912-402c-a1fe-8865401b6d39/image.png)
-
-## Palvelun osa-aluejako (Service Domain areas)
-
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
