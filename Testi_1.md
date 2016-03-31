@@ -17,7 +17,7 @@ Tarkistetetaan salasanan vaihdon toiminta.
 
 ### Testin tavoite
 
-Tarkistetaan, että käyttäjän vaihtaessa salasanan salasana on vaatimusten mukainen.
+Tarkistetaan, että järjestelmä hyväsksyy vain ja ainostaan oikeanlaisen salasanan, kun käyttäjä haluaa vaihtaa sen.
 
 ### Linkit
  
