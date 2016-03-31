@@ -30,9 +30,10 @@ esim 1: Palvelu saavutettavissa, Käyttäjätili aktivoitu ja käyttäjä on kir
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Vaihda salasana käyttäjätilin asetuksissa | Järjestelmä tarkistaa salasanan sopivuuden |
-| 2. Uusi salasana otetaan käyttöön | |
-| 3. Kirjaudu sisään käyttäen uutta salasanaa | kirjautuminen onnistuu |
+| 1. Anna uusi kaksi merkkiä liian lyhyt salasana | Järjestelmä herjaa kelvottomasta salasanasta |
+| 2. Anna uusi kelpo salasana | Järjestelmä toteaa salasanan sopivaksi |
+| 3. Uusi salasana otetaan käyttöön | |
+| 4. Kirjaudu sisään käyttäen uutta salasanaa | kirjautuminen onnistuu |
 
 
 ### Huomioitava testin aikana
