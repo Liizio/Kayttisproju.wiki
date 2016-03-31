@@ -27,7 +27,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * _Käyttäjänä haluan, että ruokavarasto on hyvin suojattu minun dobermanniltani, sillä hän on erittäin tarkka löytämään ruuat ja hajoittamaan heppoiset paperiset ruokapussit._
 
 ### Käyttöliittymänäkymä/mock
-
+[](http://i.imgur.com/SkgPXFU.png)
 https://www.fluidui.com/editor/live/preview/p_abd42ddae12a40f731652bf601ea3437.1459430623681
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
