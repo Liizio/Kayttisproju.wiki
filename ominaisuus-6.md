@@ -26,6 +26,7 @@ Vastuuhenkilö: Liizio
 
 * Käyttöliittymän tulee toimia jouhevasti vanhoillakin laitteilla
 * Järjestelmä tallentaa klippejä elikon liikkeistä, ja säilyttää niitä määräajan laitteen muistissa
+* Videokuva käyttää H.264 enkoodausta
 
 ### Ominaisuuteen liittyvät rajaukset
 
