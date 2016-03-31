@@ -14,7 +14,7 @@ Vastuuhenkilö: Liizio
 
 ### Käyttöliittymänäkymä/mock
 
-* [Käyttöliittymä mock-up](/https://www.fluidui.com/editor/live/preview/p_8eafmBbtMw7yB9nJCoP5S8MAyZFqddeM.1459426375188)
+* [Käyttöliittymä Mock-Up](/https://www.fluidui.com/editor/live/preview/p_8eafmBbtMw7yB9nJCoP5S8MAyZFqddeM.1459426375188)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
