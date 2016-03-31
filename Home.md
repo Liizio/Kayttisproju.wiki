@@ -1,1 +1,1 @@
-(Vaatimusmäärittelyyn)[vaatimusmäärittely]
+[Vaatimusmäärittelyyn](vaatimusmäärittely)
