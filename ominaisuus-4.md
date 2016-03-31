@@ -26,15 +26,15 @@ Vastuuhenkilö: Liizio
 * Monia erilaisia lisälaitteita
 * Kustomointimahdollisuus myös erilaisten värien muodossa
 * Lisälaitteiden asennus onnistuu helposti
+* Saatavilla on ainakin ruoka -lisälaite.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Kaikki Lisälaitteet ovat suoraan yhteensopivia erilaisten PetCapsuleiden kanssa
-* PetCapsulessa on neljä paikkaa eri lisälaitteille.
+* Kaikki Lisälaitteet ovat suoraan yhteensopivia erilaisten PetCapsuleiden kanssa.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* -
+* PetCapsulessa on neljä paikkaa eri lisälaitteille.
 
 ### Testauksessa huomioitavaa:
 
