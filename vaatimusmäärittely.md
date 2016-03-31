@@ -1,7 +1,7 @@
 
 #PetCapsule -palvelun vaatimusmäärittely
 
-Dokumentin versionumero 0.1.337 alpha, like its makers.
+Dokumentin versionumero 1.2
 
 ### Materiaalin luokittelu
 
