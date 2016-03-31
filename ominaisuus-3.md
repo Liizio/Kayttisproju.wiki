@@ -25,13 +25,11 @@ https://www.fluidui.com/editor/live/preview/p_8eafmBbtMw7yB9nJCoP5S8MAyZFqddeM.1
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Käyttöliittymän tulee toimia jouhevasti vanhoillakin laitteilla
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* -
 
 ### Testauksessa huomioitavaa:
 
