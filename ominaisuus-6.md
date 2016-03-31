@@ -15,7 +15,7 @@ Vastuuhenkilö: Liizio
 
 * Käyttäjänä haluan, että näen lemmikkini sovelluksen kautta aina kun haluan, koska minun tulee tietää elikkoni tila koko ajan.
 * Käyttäjänä haluan mahdollisuuden katsella elikkoni liikkeitä jälkeenpäin, sillä en voi olla kokoajan seuraamassa sitä livenä.
-* Käyttäjänä haluan mahdollisuuden jakaa videoita elikkoni kommelluksista päivän aikana, sillä siten koen saavani hyväksyntää muilta, vaikka olenkin pelkkä ihmisejn kuori.
+* Käyttäjänä haluan mahdollisuuden jakaa videoita elikkoni kommelluksista päivän aikana, sillä siten koen saavani hyväksyntää muilta, vaikka olenkin pelkkä ontto ihmisen kuori.
 
 ### Käyttöliittymänäkymä/mock
 
