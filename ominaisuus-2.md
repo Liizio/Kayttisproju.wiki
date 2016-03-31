@@ -29,7 +29,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Käyttöliittymänäkymä/mock
 <img src="http://i.imgur.com/SkgPXFU.png" width="300">
 
-https://www.fluidui.com/editor/live/preview/p_abd42ddae12a40f731652bf601ea3437.1459430623681
+[FLUIDUI Mockup](https://www.fluidui.com/editor/live/preview/p_abd42ddae12a40f731652bf601ea3437.1459430623681)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
@@ -52,8 +52,8 @@ https://www.fluidui.com/editor/live/preview/p_abd42ddae12a40f731652bf601ea3437.1
 * Ajastuksen voi enintään asettaa 3 vuotta etukäteen
 
 
-### Testauksessa huomioitavaa:
-
+### Testi
+[Etäruokinnan testi](Testi_2)
 
 
 
