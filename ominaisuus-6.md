@@ -9,7 +9,7 @@ Vastuuhenkilö: Liizio
 
 ### Käyttötapaukset (Use Cases)
 
-*-
+* -
 
 ### Käyttöliittymänäkymä/mock
 
