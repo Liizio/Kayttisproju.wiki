@@ -27,8 +27,6 @@ esim 1: Palvelu saavutettavissa, Käyttäjätili aktivoitu ja käyttäjä on kir
 
 ### Testiaskeleet (Test Steps)
 
-esim 1:
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
@@ -43,14 +41,12 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 ### Testin lopputilanne (End-State)
 
-esim 1:
  - salasanan vaihto onnistui
-
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 esim 1:
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
+PASS Uusi salasana on otettu käyttöön ja se on vaatimusten mukainen.
 
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+FAIL Uuden salasanan käyttöönotto epäonnistuu tai järjestelmä hyväksyy kelpaamattoman salasanan.
