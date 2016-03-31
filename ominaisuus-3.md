@@ -8,6 +8,8 @@ Vastuuhenkilö: Liizio
 
 ### Käyttötapaukset (Use Cases)
 
+* [Käyttäjätunnuksen luominen](Usecase_1_1)
+
 ### Käyttöliittymänäkymä/mock
 
 https://www.fluidui.com/editor/live/preview/p_8eafmBbtMw7yB9nJCoP5S8MAyZFqddeM.1459426375188
