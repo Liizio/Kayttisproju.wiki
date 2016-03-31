@@ -28,6 +28,7 @@ Vastuuhenkilö: Liizio
 
 * Kaikki Lisälaitteet ovat suoraan yhteensopivia erilaisten PetCapsuleiden kanssa.
 * Lelut ja koristeet eivät saa haitata Petcapsulen normaalia toimintaa.
+* Kaikkien virallisten PetCapsule leluje/koristeiden/lisälaitteiden täytyy olla ehdottoman turvallisia eri lemmikeille
 
 ### Ominaisuuteen liittyvät rajaukset
 
