@@ -8,20 +8,16 @@ Vastuuhenkilö: Liizio
 
 ### Käyttötapaukset (Use Cases)
 
-* Vaatimukset
-  * Käyttöliittymä ja ohjeet yleisimmillä kielillä
-  * QR-koodi rekisteröinti mahdollista
-  * Käyttöliittymä suurikokoinen ja skaalautuva
-  * Monimutkaisemmat ominaisuudet piilossa peruskäyttäjältä
-
 ### Käyttöliittymänäkymä/mock
 
 https://www.fluidui.com/editor/live/preview/p_8eafmBbtMw7yB9nJCoP5S8MAyZFqddeM.1459426375188
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+  * Käyttöliittymä ja ohjeet yleisimmillä kielillä
+  * QR-koodi rekisteröinti mahdollista
+  * Käyttöliittymä suurikokoinen ja skaalautuva
+  * Monimutkaisemmat ominaisuudet piilossa peruskäyttäjältä
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
