@@ -17,12 +17,15 @@ Vastuuhenkilö: Liizio
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-  * Kamera aktivoituu, kun elikko liikehtii
-  * Käyttäjä voi myöhemmin katsella eläimen liikkeitä sovelluksen kautta
+* Kamera aktivoituu, kun elikko liikehtii
+* Käyttäjä voi myöhemmin katsella eläimen liikkeitä sovelluksen kautta
+* Klippejä voi jakaa sosiaaliseen mediaan suoraan sovelluksen kautta
+* Klippien poisto ja tallennus toimii suoraan sovelluksen kautta
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Käyttöliittymän tulee toimia jouhevasti vanhoillakin laitteilla
+* Järjestelmä tallentaa klippejä elikon liikkeistä, ja säilyttää niitä määräajan laitteen muistissa
 
 ### Ominaisuuteen liittyvät rajaukset
 
