@@ -7,13 +7,6 @@
 
 Ominaisuuden tarkotuksena on sallia käyttäjän ottaa videoyhteys Petcapsuleen etänä Internetin kautta.
 
-### Käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
   
