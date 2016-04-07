@@ -78,13 +78,46 @@ Narsuman
 * [Ruuan jakaminen](Usecase_2_2)
 * [Automaattisen ruuanjaon asettaminen](Usecase_2_3)
 
-### Vaatimukset 
+### Toiminnalliset vaatimukset 
 
-| Vaatimus ID | Kuvaus | Tyyppi |
+| Vaatimus ID | Kuvaus | Vastuualue |
 |:-----:|:-----:|:-----:|
-|V001| HEHE  | Toiminnallinen |
-|V002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |
-|V003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |
+|VT001| Videoyhteyden saa tietokoneilla ja mobiililaitteilla | Videoryhmä |
+|VT002| Käyttäjä näkee ruudulla videoyhteyden lopettamisen mahdollistaman napin | Videoryhmä |
+|VT003| Videon laatu voi muuttua internetyhteyden nopeuden mukaan | Videoryhmä |
+|VT004| Ruokavaraston tilanteen tarkistus | Ruokalisälaite |
+|VT005| Automaattisen ruuanjaon asetus | Ruokalisälaite |
+|VT006| Manuaalinen ruuanjakomahdollisuus | Ruokalisälaite |
+|VT007| Käyttäjä voi määritellä, kuinka paljon ruokaa hän haluaa jakaa | Ruokalisälaite |
+|VT008| Virhetilanteessa käyttäjän varoittaminen | Ruokalisälaite |
+|VT009| Äänimerkin antaminen lemmikille, kun ruuanjako on aloitettu | Ruokalisälaite |
+|VT010| Lisälaite yhdistetään Petcapsuleen yhdellä johdolla | Lisälaitetiimi |
+|VT011| Sovelluksessa on erillinen lisälaite valikko, jossa näkee kaikki yhdistetyt lisälaitteet ja niiden toiminnot| Lisälaitetiimi |
+|VT012| Petcapsule tunnistaa lisälaitteen automaattisesti | Lisälaitetiimi |
+
+
+
+### Ei-toiminnalliset vaatimukset 
+
+| Vaatimus ID | Kuvaus | Vastuualue |
+|:-----:|:-----:|:-----:|
+|VET001| Videoyhteys on 60 FPS | Videoryhmä |
+|VET002| Videon viive on alle sekunti | Videoryhmä |
+|VET003| Äänen bitrate on vähintään 64 kbps | Videoryhmä |
+|VET004| Videon bitrate on vähintään 500 kbps | Videoryhmä |
+|VET005| Videopuhelu tallennetaan Petcapsulen palvelimille 30 päiväksi | Videoryhmä |
+|VET006| Ruokavarasto suojattu lemmikiltä | Ruokalisälaite |
+|VET007| Ruuan jakaminen 50g tarkkuudella | Ruokalisälaite |
+|VET008| Ajastuksen toimiminen 1 minuutin tarkkuudella | Ruokalisälaite |
+|VET009| Ajastuksien varmuuskopiointi palvelimilla | Ruokalisälaite |
+|VET010| Lisälaitteen tunnistamisessa kestää alle 10 sekuntia| Lisälaitetiimi |
+|VET011| Lisälaite toimii USB:n kautta saamalla virralla | Lisälaitetiimi |
+|VET012| Lisälaite kommunikoi Petcapsulen kanssa USB:n kautta| Lisälaitetiimi |
+|VET013| Johto on hyvin suojattu lemmikkejä vastaan| Lisälaitetiimi |
+
+
+
+
 
 
 ## [Riskit](Riskit)  (Risks)
