@@ -94,7 +94,23 @@ Narsuman
 |VT010| Lisälaite yhdistetään Petcapsuleen yhdellä johdolla | Lisälaitetiimi |
 |VT011| Sovelluksessa on erillinen lisälaite valikko, jossa näkee kaikki yhdistetyt lisälaitteet ja niiden toiminnot| Lisälaitetiimi |
 |VT012| Petcapsule tunnistaa lisälaitteen automaattisesti | Lisälaitetiimi |
-
+|VT013| Petcapsule mobiilisovelluksen on toimittava Android 2.0:lla ja uudemmilla | Mobiilitiimi |
+|VT014| Käyttöliittymä ja ohjeet yleisimmillä kielillä | Käyttisryhmä |
+|VT015| QR-koodi rekisteröinti mahdollista | Käyttisryhmä |
+|VT016| Käyttöliittymä suurikokoinen ja skaalautuva | Käyttisryhmä |
+|VT017| Monimutkaisemmat ominaisuudet piilossa peruskäyttäjältä | Käyttisryhmä |
+|VT018| Tarjolla Erikokoisia Petcapsuleja eri kokoisille eläimille | Kustomointiryhmä |
+|VT019| Monia erilaisia lisälaitteita | Kustomointiryhmä |
+|VT020| Kustomointimahdollisuus myös erilaisten värien muodossa | Kustomointiryhmä |
+|VT021| Lisälaitteiden asennus onnistuu helposti | Kustomointiryhmä |
+|VT022| PetCapsuleen on asennettavissa suoraan erilaisia leluja eri eläimille | Kustomointiryhmä |
+|VT023| PetCapsulen sisustus on kustomoitavissa erilaisilla matoilla ja muilla koristeilla | Kustomointiryhmä |
+|VT024| PetCapsulen valaistus on muutettavissa erilaisilla valoilla | Kustomointiryhmä |
+|VT025| Tarjolla Erikokoisia Petcapsuleja eri kokoisille eläimille | Kustomointiryhmä |
+|VT026| Kamera aktivoituu, kun elikko liikehtii | Videoryhmä |
+|VT027| Käyttäjä voi myöhemmin katsella eläimen liikkeitä sovelluksen kautta | Videoryhmä |
+|VT028| Klippejä voi jakaa sosiaaliseen mediaan suoraan sovelluksen kautta | Videoryhmä |
+|VT029| Klippien poisto ja tallennus toimii suoraan sovelluksen kautta | Videoryhmä |
 
 
 ### Ei-toiminnalliset vaatimukset 
@@ -114,7 +130,13 @@ Narsuman
 |VET011| Lisälaite toimii USB:n kautta saamalla virralla | Lisälaitetiimi |
 |VET012| Lisälaite kommunikoi Petcapsulen kanssa USB:n kautta| Lisälaitetiimi |
 |VET013| Johto on hyvin suojattu lemmikkejä vastaan| Lisälaitetiimi |
-
+|VET014| Käyttöliittymän tulee toimia jouhevasti vanhoillakin laitteilla | Käyttisryhmä |
+|VET015| Kaikki Lisälaitteet ovat suoraan yhteensopivia erilaisten PetCapsuleiden kanssa | Kustomointiryhmä |
+|VET016| Lelut ja koristeet eivät saa haitata Petcapsulen normaalia toimintaa | Kustomointiryhmä |
+|VET017| Kaikkien virallisten PetCapsule leluje/koristeiden/lisälaitteiden täytyy olla ehdottoman turvallisia eri lemmikeille | Kustomointiryhmä |
+|VET018| Käyttöliittymän tulee toimia jouhevasti vanhoillakin laitteilla | Videoryhmä |
+|VET019| Videokuva käyttää H.264 enkoodausta | Videoryhmä |
+|VET020| Järjestelmä tallentaa klippejä elikon liikkeistä, ja säilyttää niitä määräajan laitteen muistissa | Videoryhmä |
 
 
 
