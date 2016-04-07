@@ -29,8 +29,9 @@ Petcapsule-sovelluksessa ruokalisälaitteen hallinnassa
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Aseta ruuanjako samalle päivälle 5 minuuttia eteenpäin | Lisälaite jakaa ruuan viiden minuutin kuluttua |
-| 2. Aseta ruuanjako eilisille päivälle | Järjestelmä antaa virheilmotuksen |
+
+| 1. Aseta ruuanjako eilisille päivälle | Järjestelmä antaa virheilmotuksen |
+| 2. Aseta ruuanjako samalle päivälle 5 minuuttia eteenpäin | Lisälaite jakaa ruuan viiden minuutin kuluttua |
 | 3. Aseta ruuanjako huomiseksi klo 09:00 | Lisälaite jakaa ruuan huomenna klo 09:00 |
 
 
