@@ -133,10 +133,12 @@ Narsuman
 |VET014| Käyttöliittymän tulee toimia jouhevasti vanhoillakin laitteilla | Käyttisryhmä |
 |VET015| Kaikki Lisälaitteet ovat suoraan yhteensopivia erilaisten PetCapsuleiden kanssa | Kustomointiryhmä |
 |VET016| Lelut ja koristeet eivät saa haitata Petcapsulen normaalia toimintaa | Kustomointiryhmä |
-|VET017| Kaikkien virallisten PetCapsule leluje/koristeiden/lisälaitteiden täytyy olla ehdottoman turvallisia eri lemmikeille | Kustomointiryhmä |
+|VET017| Kaikkien virallisten PetCapsule lelujen/koristeiden/lisälaitteiden täytyy olla ehdottoman turvallisia eri lemmikeille | Kustomointiryhmä |
 |VET018| Käyttöliittymän tulee toimia jouhevasti vanhoillakin laitteilla | Videoryhmä |
 |VET019| Videokuva käyttää H.264 enkoodausta | Videoryhmä |
 |VET020| Järjestelmä tallentaa klippejä elikon liikkeistä, ja säilyttää niitä määräajan laitteen muistissa | Videoryhmä |
+|VET021| Palvelimilla pitää olla hyvät suojaukset palvelunestohyökkäksiä vastaan | Sysadmin |
+
 
 
 
