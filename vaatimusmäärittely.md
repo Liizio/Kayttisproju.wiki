@@ -44,7 +44,7 @@ Narsuman
 
 ### Asiakaspolku käyttöönotto [Profiili 1:n](JarnoPurnu) näkökulmasta
 
-![](https://www.lucidchart.com/publicSegments/view/bb6595c3-5912-402c-a1fe-8865401b6d39/image.png)
+![](https://www.lucidchart.com/publicSegments/view/d760936a-faba-44c1-a900-a6c4e4b65ed4/image.png)
 
 
 ### Asiakaspolku lisälaitteen hallinta [Profiili 4:n](Matias) näkökulmasta
