@@ -40,7 +40,7 @@ Narsuman
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![placeholder](https://www.lucidchart.com/publicSegments/view/084f6f64-91c4-4039-89f8-678242fb0576/image.png)
+![placeholder](https://www.lucidchart.com/publicSegments/view/d760936a-faba-44c1-a900-a6c4e4b65ed4/image.png)
 
 ### Asiakaspolku käyttöönotto [Profiili 1:n](JarnoPurnu) näkökulmasta
 
