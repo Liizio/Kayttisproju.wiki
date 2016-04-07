@@ -78,6 +78,15 @@ Narsuman
 * [Ruuan jakaminen](Usecase_2_2)
 * [Automaattisen ruuanjaon asettaminen](Usecase_2_3)
 
+### Vaatimukset 
+
+| Vaatimus ID | Kuvaus | Tyyppi |
+|:-----:|:-----:|:-----:|
+|V001| HEHE  | Toiminnallinen |
+|V002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |
+|V003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |
+
+
 ## [Riskit](Riskit)  (Risks)
 
 
