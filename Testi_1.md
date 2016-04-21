@@ -18,8 +18,8 @@ Tarkistetaan, että järjestelmä hyväsksyy vain ja ainostaan oikeanlaisen sala
 
 ### Linkit
  
-  * Käyttötapaus: [Usecase_1_2]()
-  * Ominaisuus: [ominaisuus 3]()
+  * Käyttötapaus: [Usecase_1_2](Usecase_1_2)
+  * Ominaisuus: [ominaisuus 3](ominaisuus 3)
 
 ### Alkutilanne (Pre-state): 
 
